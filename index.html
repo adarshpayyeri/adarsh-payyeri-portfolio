@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adarsh P | Toolroom and mould maintenance</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#FBF8EF;--paper:#FFFDF7;--green:#123F32;--gold:#B08D3E;--ink:#24302B;--line:#DDD3B8;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{background:var(--ivory);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;color:var(--green);line-height:1.2}
+h1{font-size:clamp(2.6rem,8vw,4.5rem)}
+h2{font-size:2rem;margin-bottom:24px;padding-bottom:10px;border-bottom:1px solid var(--gold)}
+h3{font-size:1.15rem;margin-bottom:6px}
+.wrap{max-width:960px;margin:auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:5;background:var(--green);border-bottom:3px solid var(--gold)}
+nav .wrap{display:flex;gap:22px;overflow-x:auto;white-space:nowrap}
+nav a{color:var(--ivory);text-decoration:none;padding:15px 0;font-size:.92rem}
+nav a:hover{color:#E4C77E}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+section{padding:56px 0 8px}
+.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:40px;align-items:center}
+.role{font-size:1.15rem;font-weight:500;margin:8px 0 16px}
+.btn{display:inline-block;margin-top:24px;background:var(--green);color:var(--ivory);padding:13px 26px;text-decoration:none;font-weight:600;border-bottom:3px solid var(--gold)}
+.alt{background:transparent;color:var(--green);border:1px solid var(--green);border-bottom:3px solid var(--gold);margin-left:10px}
+.photo{aspect-ratio:4/5;width:100%;max-width:300px;justify-self:center;border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:8px;display:grid;place-items:center;background:var(--paper);text-align:center;padding:16px}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);margin-top:56px;border-block:1px solid var(--gold)}
+.nums div{padding:22px 8px;text-align:center}
+.nums b{display:block;font:700 2.2rem "Playfair Display",Georgia,serif;color:var(--green)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--gold);padding:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin-top:24px}
+.chips li{border:1px solid var(--green);border-radius:30px;padding:5px 14px;font-size:.9rem}
+.time{list-style:none;border-left:2px solid var(--gold)}
+.time>li{position:relative;padding:0 0 32px 24px}
+.time>li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--green)}
+.time ul,.edu{padding-left:18px}
+.meta{font-size:.9rem;font-weight:500;margin-bottom:8px}
+.edu{margin-top:16px}
+.edit{background:#F3E7C4;padding:0 4px;font-size:.9em}
+footer{background:var(--green);color:var(--ivory);margin-top:56px;padding:36px 0;text-align:center}
+footer a{color:#E4C77E;margin:0 10px}
+.photo{padding:0;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover}
+.role{color:var(--green)}
+.two{grid-template-columns:1fr 1fr}
+.card,.btn,.chips li,.contact a{transition:transform .2s,box-shadow .2s,background .2s}
+.card:hover,.btn:hover,.contact a:hover{transform:translateY(-3px);box-shadow:0 8px 18px #123f3226}
+.chips li:hover{background:#F3E7C4}
+.lang{list-style:none;max-width:360px}.lang li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line)}
+.dots{color:var(--gold);letter-spacing:3px}
+.contact{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.contact a{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--gold);padding:10px 16px;margin:0;overflow-wrap:anywhere;text-decoration:none}
+.contact svg{width:18px;height:18px;fill:currentColor;flex:none}
+.credit{margin-top:28px;font-size:.85rem}
+@media(max-width:720px){
+.hero,.cards,.two{grid-template-columns:1fr}
+.alt{margin-left:0}
+.nums{grid-template-columns:1fr 1fr}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* industrial dark */
+:root{--ivory:#16181B;--paper:#23272D;--green:#F2F3F5;--gold:#FF6A1F;--ink:#C9CDD3;--line:#3A4049;color-scheme:dark}
+nav{background:#0F1113}nav a{color:var(--green)}nav a:hover,footer a{color:#FF9255}
+footer{background:#0F1113;border-top:3px solid var(--gold)}footer h2{color:var(--green)!important}
+.btn{background:var(--gold);color:#16181B;border-bottom-color:#B8480F}
+.btn.alt{background:transparent;color:var(--green);border-color:var(--gold)}
+.nums b,.role{color:var(--gold)}
+.card{border-top-width:4px}
+.card:hover,.btn:hover,.contact a:hover{box-shadow:0 8px 20px #ff6a1f40}
+.chips li{border-color:var(--line);background:var(--paper);border-radius:4px}
+.chips li:hover{background:#3A2A20;border-color:var(--gold)}
+.card .chips li{background:var(--ivory)}
+.time>li::before{background:var(--gold)}
+.edit{background:#3A2A20}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div class="wrap">
+<a href="#top">Adarsh P</a><a href="#about">About</a><a href="#do">What I do</a><a href="#skills">Expertise</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+</div></nav>
+
+<main class="wrap" id="top">
+<section class="hero">
+<div>
+<h1>Adarsh P</h1>
+<p class="role">Assistant Manager | Toolroom | Mould Maintenance | Injection Moulds</p>
+<p>Keeping moulds production-ready through preventive maintenance, root cause analysis and continuous improvement.</p>
+<a class="btn" href="#contact">Get in touch</a>
+<a class="btn alt" download="Adarsh-P-Resume.pdf" href="data:application/pdf;base64,JVBERi0xLjQKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUiAvRjMgNCAwIFIKPj4KZW5kb2JqCjIgMCBvYmoKPDwKL0Jhc2VGb250IC9IZWx2ZXRpY2EgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YxIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKMyAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYS1Cb2xkIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GMiAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjQgMCBvYmoKPDwKL0Jhc2VGb250IC9IZWx2ZXRpY2EtQm9sZE9ibGlxdWUgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YzIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNSAwIG9iago8PAovQ29udGVudHMgMTAgMCBSIC9NZWRpYUJveCBbIDAgMCA1OTUuMjc1NiA4NDEuODg5OCBdIC9QYXJlbnQgOSAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKNiAwIG9iago8PAovQ29udGVudHMgMTEgMCBSIC9NZWRpYUJveCBbIDAgMCA1OTUuMjc1NiA4NDEuODg5OCBdIC9QYXJlbnQgOSAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKNyAwIG9iago8PAovUGFnZU1vZGUgL1VzZU5vbmUgL1BhZ2VzIDkgMCBSIC9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iago4IDAgb2JqCjw8Ci9BdXRob3IgKFwoYW5vbnltb3VzXCkpIC9DcmVhdGlvbkRhdGUgKEQ6MjAyNjEyMjYxMDM1MzErMDAnMDAnKSAvQ3JlYXRvciAoXCh1bnNwZWNpZmllZFwpKSAvS2V5d29yZHMgKCkgL01vZERhdGUgKEQ6MjAyNjEyMjYxMDM1MzErMDAnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExhYiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAoXCh1bnNwZWNpZmllZFwpKSAvVGl0bGUgKEFkYXJzaCBQIFJlc3VtZSkgL1RyYXBwZWQgL0ZhbHNlCj4+CmVuZG9iago5IDAgb2JqCjw8Ci9Db3VudCAyIC9LaWRzIFsgNSAwIFIgNiAwIFIgXSAvVHlwZSAvUGFnZXMKPj4KZW5kb2JqCjEwIDAgb2JqCjw8Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDI2OTEKPj4Kc3RyZWFtCkdhdWBWOyxjTDcmcTZIW2Q0XFM/Z2s/L1srRyUiNUpYcDNtIiNpZy1lbUBrakNyT2Y/UTg0VTNTI3VZWnFtR2RYME91cU5ZLSkjJyUxcF1cSipQVjo/YWtqVCErL1V1NTpNRDtUJGs1WCwpVGl1YzZ0YT8rNEJlTS91RVIkXVNZcDk3bWUyUzdmREItUEBNN1YjNyc0PWMvLkM3VzBuLEsoNzZTS2thODkqQSJHKTRNIzElMzNsXmMqOHBkSjhZXG00RkRlXSc5VlozSWprS2dGIl5bXnVFbChhSTIvZmUiZCIzIVBrJlhNOThGXFhxTVsmOjFVLCpTPmxVPiZSPUhrWD5WVi0nanE8Si8rYD1XcGMkOko/PVBcXkNrUi5hPmBCO3UwY1dHLyMqMltYPi1USzBgXj8jTC51LjtwVSxeWWc4UycrbWBzcSlUMVAuNGBQU0pGWyYnZ0NuQGkvME8/bUowMmlLRVYsVmIraGAiUy1jKEBeaWFmV0JLPmoranEyWDQwODM/QSpXPFlHOXBBayk/UFY8JFRsLGMvVmQ/UCFQKzxGLzgrW1hbYWBtbyJZJHB0VE8kUmtkY0Y9UygrNGJZIS1DNiYsKCNoWShaaDpqSilvMGs0XGIiLHQmaCtxTl9BZEpNNlIvNDs2cD4zViFZOV1mTiwuNXIlKDJrNz5dOkRfX0lAYVtwU1pZTWkoPiYpIyReOlBGPlFINW8rJG5IdWBCPkBCdWtCJEIzXVY8VlhBYFdwJT1tQjw7N08vPCc5VlRDaUw8VT91WzkqZExVO3NnT090SjBxUlMnYyhvciJUcDc/NTJiOTRlNl1CO1A4PFxbZiYtRi1URE40O1UmMDEhUGp1XCI8T05OYWtSUENYVE5CcUdpcDFiJTlmQG1vNGRMKzw8cDkocCJOVTA/aDFQcVJIMyRwYVN0YGVNOSg7aSgyZWEjYWlvJkNdWTZdZEEmNCs3NSFmO0gxNjZuMj5PN208XkxGJ0A/YT9CMFJxQnVfUEVAX3A+VV9nS1ctPDRIZVk9VXJvJWdvalxiPydxPixWOWM9aUBEczdQVD4uKWB0UDJxTlokJEdoYFleYUJcMlNmaGkrPUNtMzZGK3RNXyo6OikjXzg9I1FGcj5PSG50Vi4nUjlaQldrbCN1cDlJPWloNHAqQWgoKlw3NT1YMUI3QUAxKktkPnNJSERvT0NmNkBKI0BMWWxhVm0+SlYicnVSX1smdXUnUTpWUjF1VjNZTXE5OltPdVtpQGZmNTQsTmVgODA6Ui0oIztXMVNmR2gwXjFoY0dBaFwvKUsuW3Vxbj8wQiFELGJVOzQmNk1eOz85Y3JNKUVRU3N1Tiw/c2tzWDwlY1liIzxrKCZTLUpUS0JRQS81ZlY2TCJjLmNJLTcmLW9oPlxJMmowYWoyQ2JkSEYyYVt0OT8kInE3OTwhUkJeVlVEbkBGKV1WRClDLkA9SiIvO1tiSFNaTEcmTzNaVXVrT2BGTkVGX1RJVTwiO1BdZmthNVNtO2Nrb01LcSZYN1BGQF5tUGFYYTloSG1XSl46QURvc1VAUWVoKEckMlxbJmg0W2lXU0MzK142LVROay5SViFIPCg2NSQ4NCZhWnEodWM1O1BCaW1gYl1jQiNCZCRyPycyRWYmYj5RQkkkODBMX3UsR19RZSFYLU9cWW0jNSIwOFtnUDFXVixjYDAhP0NBXmtZNDU0biw8c1coJkBAWW0+IlQsZSRhdU9KWDI7T3VYXk1Ec1FTXWM3JWtdPVFdMTI1RzhjLSFdaiVXblozKS1vcUNzUlBKWEZnP2xqOiUmN0FqO25JIzo7Ry9kOG5TOlxGcDYsbkRpRU9NXTU8bnFlMzkrOSxgRy5UP1JFLDFuazsvWiRpPiVYKTBuUlpWOzxUS1F1TXNnO1lfSydmYDchPl9fKjNzLE4tbGNkQTdlc2sycEJlc1MqalI7SyV1cl5aXzxcWkxvMl5PTixGMTwhMys3WTNLbkFTVkFRPnVbZ25LZyRqOnFFRjlaaCEnSiUoYUtVV3QmOGU6JyZDNUhZdTVPR1RwWCJDbHEhUDBMWTppak1DNVNZYU1rMXVRMW8rS2ZjLEksbyZCUk0nSCUrU3UkZWkjSG0rIjFQUTslY0NsM09rSmttTzUxLzNcai5TISclPE1bWy5dSVBePHAhJmVPJV5GST8yXDFGIVYmOGIzQF1VQkZpKUZbJ11aRW1ZYTBlJ29rYyhIMkRtMWszTz5YZUMpVkZJYShcYiNEI3MtQkFfUU5oMkg5TDJjIjhjKklMXnNdRnNgJF5WRyY1NHBIdHA5TSVrPV9BOnAwRVwoVytcamJbI1sjYFhmY0E6T2FQWzRhPE5CIT0yOlUoWmMpRmIvZVxqOC8pVHVBQ01PXC1rLl5sc3VWUWAhIVgza2JJW2BRJyVVaEhYQDVuLC9lTS0xaUpePW8ibW5bYSdzL2gkXV1EaFx0VVQxUl0xV1ZrODopM1IhX1JpUDhHQi9ZbFhTPzI6VHAkRmw5J1glUXVeSnQwcSlnMmcjOm9aXTAwKldFN1hcJ09Qc3IpPiViX18qSUwiXjcvJD0yNVg1RT4+cT1Ka21EdDE0ZDVcWlNLai5UcjQ9JUZVT0szYiw+dWFnclBuSm1cLV5KOlFpMjs6ZVVWTmdUWyNSWWlbaF8xdCwtRDo5W2BSXTxsXyI3OipRYmQrUSFNRVUySzg9JWAwYW1yUEpvQmM5QzBtKlk4dVVGJF4sQTRtME9pMVJqS0ZLVFpQXTRGZzlpMkFEQEFLIWRpZUE2JGIpRnA+PWdUJSRXbVckaF1qSUBkaG8yVyFhL0YkSGpGUllFa0ZBSEBkPDRtczhLZ1dfaDoyNUt1QkJDXF42SkFsRzNWcDBOczhQVV4lSltIRDI5QD49P01GITc8Wk0zYllGRzxpXGtuS3BSSCFxRWhlWCVjN203KTMqO1Y2cWMmbjRibD9vUCdeOGE9MTFQcHFNKDIjKzVJQmVzI2koWkJoXTdXNjJYcUksUSdiMWBLT2tWRmNSMGZAQkVXbkZCOjYzQ0lCIjwzSlJRU3M1YkglTUtPamRUKTp0N2MoSC0kNU1rSjQkMDhTUjctJWhfakYtaj9ANThxRCZZQVVWXmYtPEk+TiFjXTNrbDVRQDVWWDxOIyREYWFYVEluVVskQTxPMnBQaD9RSyE/WGE2ZlBxXFsoXllqbUcxWl0nJlgmMUoiSEpqX1g9Ui8zLD09cmMxLVdKJU9cVTQ4UE8jLU1QQFs8IlkmOG9KXkxfMVJsck8nMnAjcF1HZmNzO3JkdTwrUG1lSk1EQVZcP0luMjczbVtTWDZwIzlkPUY6JW0qVkVldFlIJmssamtMaDNcNUUzNlhoYGpJNkpjTSlaMl1uYyo+Mjw1NldcVz90MmErMzdgMGonVDxTXjI6QE9PXFwvZT85cyUnXVFsKGNvMk9idEYkcSZNQVpLaDdFJSU3RlI6O2xVQXAyTDNdOV1cQSsoNTRCS19bME4kMXEsaCsvPyZwLiNDOmNdJiM4b1xlN2VHQlMyTFZcOTI7aD8mYldtcFpPbW9OOFgyaChxO0pLVWZ+PmVuZHN0cmVhbQplbmRvYmoKMTEgMCBvYmoKPDwKL0ZpbHRlciBbIC9BU0NJSTg1RGVjb2RlIC9GbGF0ZURlY29kZSBdIC9MZW5ndGggMTk0Cj4+CnN0cmVhbQpHYXNjPWJtTTxBJGpaOUtUQWs/Ii48Q3BTVyltRWVAMzEqNzVrMVVNZzQ5X0VeOmRbM0pZIiw0UVInPiFPQHJFTWBzP0p1YjpTOFBuLSlkJy0rSD1jbEU5Piw9ay4xWlBvNm5kWjY+MmkyJyxONy9rcWk5OzVpIzVOUjRjNV1tRXEsKnAyQiJHVlJWT00vVStHcm9ON2o0UmtsImdZTil1PlckXT01QyY3JSVKRChjMjp0QT9JXWMjTiFDZDhSYmx+PmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDEyCjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAwMDAwMDA2MSAwMDAwMCBuIAowMDAwMDAwMTEyIDAwMDAwIG4gCjAwMDAwMDAyMTkgMDAwMDAgbiAKMDAwMDAwMDMzMSAwMDAwMCBuIAowMDAwMDAwNDUwIDAwMDAwIG4gCjAwMDAwMDA2NTQgMDAwMDAgbiAKMDAwMDAwMDg1OCAwMDAwMCBuIAowMDAwMDAwOTI2IDAwMDAwIG4gCjAwMDAwMDEyMDggMDAwMDAgbiAKMDAwMDAwMTI3MyAwMDAwMCBuIAowMDAwMDA0MDU2IDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lEIApbPGZjYTliNTFlOTI0MjIxMWUxNGNmOTlkNmU5ZWQ3OTI3PjxmY2E5YjUxZTkyNDIyMTFlMTRjZjk5ZDZlOWVkNzkyNz5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gOCAwIFIKL1Jvb3QgNyAwIFIKL1NpemUgMTIKPj4Kc3RhcnR4cmVmCjQzNDEKJSVFT0YK">Download resume</a>
+</div>
+<div class="photo"><img src="1000414219.jpeg" alt="Adarsh P" onerror="this.replaceWith('Add 1000414219.jpeg beside this file')"></div>
+</section>
+
+<div class="nums">
+<div><b>4+</b>years in toolroom work</div>
+<div><b>350+</b>moulds currently handling</div>
+<div><b>1–64</b>cavity moulds</div>
+<div><b>20–180 t</b>moulding machines</div>
+</div>
+
+<section id="about">
+<h2>About</h2>
+<p>I have experience in conventional and non-conventional machining, and a strong grounding in engineering drawings and manufacturing techniques. I am based in Pune. My goal is to use and grow these skills while adding to my company’s productivity and reputation.</p>
+</section>
+
+<section id="do">
+<h2>What I do</h2>
+<div class="cards">
+<div class="card"><h3>Preventive maintenance</h3><p>Scheduled upkeep of moulds and progressive tools to avoid unplanned breakdown hours.</p></div>
+<div class="card"><h3>Breakdown analysis</h3><p>Root cause analysis of major breakdowns, with corrective action plans.</p></div>
+<div class="card"><h3>Hot runner maintenance</h3><p>Maintenance of hot runner systems, including sprue hot runners.</p></div>
+<div class="card"><h3>Mould correction and trials</h3><p>Troubleshooting, laser weld corrections and multi-cavity mould trials.</p></div>
+<div class="card"><h3>Spares and availability</h3><p>Managing spares and keeping moulds ready for production orders.</p></div>
+<div class="card"><h3>Improvement and people</h3><p>Kaizen and poka-yoke ideas, SOPs, documentation and apprentice training.</p></div>
+</div>
+</section>
+
+<section id="skills">
+<h2>Technical expertise</h2>
+<div class="cards two"><div class="card"><h3>Moulds and tooling</h3><ul class="chips"><li>Injection moulds</li><li>Progressive tools</li><li>Hot runner maintenance</li><li>Blue matching</li><li>Diamond polishing</li></ul></div><div class="card"><h3>Machining</h3><ul class="chips"><li>Surface grinding (SG)</li><li>Cylindrical grinding (CG)</li><li>Okamoto CNC surface grinder</li><li>Agie Charmilles Form P 330 EDM</li><li>Radial drilling</li><li>Turning</li><li>Laser welding</li></ul></div><div class="card"><h3>Quality and improvement</h3><ul class="chips"><li>Root cause analysis</li><li>MTTR tracking</li><li>Kaizen</li><li>Poka-yoke</li><li>SGIA</li><li>5S</li></ul></div><div class="card"><h3>Engineering</h3><ul class="chips"><li>Engineering drawings</li><li>Precision measuring instruments</li><li>Precision compliance</li><li>Safety compliance</li></ul></div></div>
+</section>
+<section id="experience">
+<h2>Experience</h2>
+<ol class="time">
+<li><h3>Assistant Manager, ARaymond Fasteners India Pvt. Ltd.</h3><p class="meta">Pune, July 2026 to present</p>
+<ul><li>Lead root cause analysis and projects to reduce mould breakdowns</li><li>Manage preventive maintenance, spares and mould availability for production</li><li>Drive kaizens, documentation and SOP compliance</li></ul></li>
+<li><h3>Toolroom Engineer, Legrand India Pvt. Ltd.</h3><p class="meta">Jalgaon, March 2024 to March 2026<br>Nashik, March 2026 to July 2026</p>
+<ul><li>Led and trained apprentices</li><li>Maintained and corrected moulds and progressive tools, including laser welding</li><li>Completed multi-cavity mould trials within timelines</li></ul></li>
+<li><h3>In-plant Trainee, Yashoda Industries</h3><p class="meta">Ahilyanagar, August 2022 to July 2023</p>
+<ul><li>Assisted with mould assembly and trial preparation</li><li>Handled mould polishing and preventive maintenance</li></ul></li>
+</ol>
+</section>
+
+<section id="industries">
+<h2>Industries worked in</h2>
+<ul class="chips"><li>Automotive</li><li>Industrial fasteners</li><li>Electrical</li><li>Electronics</li><li>Home appliances</li></ul>
+</section>
+<section id="languages">
+<h2>Languages</h2>
+<ul class="lang"><li><span>Malayalam</span><span class="dots" aria-label="5 out of 5">●●●●●</span></li><li><span>English</span><span class="dots" aria-label="4 out of 5">●●●●○</span></li><li><span>Hindi</span><span class="dots" aria-label="4 out of 5">●●●●○</span></li><li><span>Tamil</span><span class="dots" aria-label="3 out of 5">●●●○○</span></li></ul>
+</section>
+</main>
+
+<footer id="contact"><div class="wrap">
+<h2 style="color:var(--ivory)">Get in touch</h2>
+<div class="contact"><a href="mailto:adarshpayyeri33@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h20v16H2zm2 3v11h16V7l-8 6z"/></svg>adarshpayyeri33@gmail.com</a><a href="https://www.linkedin.com/in/adarsh-payyeri" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4v12H3zm2-7a2.3 2.3 0 110 4.6A2.3 2.3 0 015 2zm5 7h4v2c1-3 8-3.5 8 3v7h-4v-6c0-3-4-3-4 0v6h-4z"/></svg>linkedin.com/in/adarsh-payyeri</a></div>
+<p class="credit">Designed &amp; Developed by Adarsh P</p>
+</div></footer>
+</body>
+</html>
